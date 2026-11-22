@@ -1,6 +1,6 @@
 # popkin+
 
-`popkin+` is a software package that extends the R package [popkin](https://github.com/StoreyLab/popkin) to be scalable for population kinship analysis in biobank-scale data. The original 
+`popkin+` is a software package that extends the R package [popkin](https://github.com/StoreyLab/popkin) to be scalable for population kinship analysis in biobank-scale data.
 
 ## Installation 
 
